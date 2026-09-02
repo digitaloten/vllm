@@ -141,7 +141,7 @@ coverage==7.10.6
     # via pytest-cov
 cramjam==2.9.0
     # via fastparquet
-cryptography==46.0.5
+cryptography==50.0.0
     # via
     #   azure-identity
     #   azure-storage-blob
@@ -515,7 +515,7 @@ networkx==3.2.1
     #   torch
 ninja==1.13.0
     # via -r requirements/test/../common.txt
-nltk==3.9.1
+nltk==3.10.3
     # via rouge-score
 num2words==0.5.14
     # via -r requirements/test/cuda.in
